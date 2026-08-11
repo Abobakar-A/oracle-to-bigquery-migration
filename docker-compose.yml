@@ -8,3 +8,14 @@ services:
       ORACLE_PWD: ${ORACLE_PASSWORD}
     env_file:
       - .env
+
+  python-app:
+    build: .
+    container_name: python-app
+    env_file:
+      - .env
+    volumes:
+      - .:/app
+    depends_on:
+      - oracle-free
+    network_mode: "service:oracle-free"
