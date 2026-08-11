@@ -216,3 +216,5 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+db-sample-schemas-23.3.zip
+db-sample-schemas-23.3/
