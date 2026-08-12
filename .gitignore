@@ -220,3 +220,4 @@ db-sample-schemas-23.3.zip
 db-sample-schemas-23.3/
 
 .bruin.ymlextraction/*.csv
+bigquery-credentials.json
