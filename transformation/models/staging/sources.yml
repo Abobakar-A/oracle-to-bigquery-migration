@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: hr_raw
+    dataset: hr_raw
+    tables:
+      - name: employees
+      - name: departments
+      - name: jobs
+      - name: locations
+      - name: job_history
+      - name: countries
+      - name: regions
